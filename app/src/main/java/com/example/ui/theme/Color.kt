@@ -1,0 +1,68 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Core Bananabot 5.0 Paper-Cut & Warm Obsidian palette (ported faithfully from public/index.html)
+val BananaBg = Color(0xFF171612)
+val BananaBgDeep = Color(0xFF0E0D0A)
+val BananaTopbar = Color(0xEA0B0D14)
+val BananaSidebar = Color(0xFF211F19)
+val BananaSidebarHover = Color(0xFF2B2820)
+val BananaLine = Color(0xFF514938)
+val BananaLineSubtle = Color(0xFF3A3427)
+
+// Paper-cut light surfaces
+val BananaPaper = Color(0xFFEEE3C9)
+val BananaPaperLight = Color(0xFFF4E9CE)
+val BananaParchment = Color(0xFFE9DFC9)
+val BananaUserBubble = Color(0xFFE8D7AE)
+val BananaUserBorder = Color(0xFF806B3E)
+val BananaPaperBorder = Color(0xFF74684E)
+val BananaTape = Color(0xFFD9C99F)
+val BananaScrapGold = Color(0xFFE4C96F)
+val BananaScrapTan = Color(0xFFD8C7A2)
+val BananaEyebrowBg = Color(0xFFE5D6AD)
+val BananaEyebrowBorder = Color(0xFF9D874C)
+val BananaEyebrowInk = Color(0xFF55431D)
+
+// Signature accents
+val BananaYellow = Color(0xFFF5D34F)
+val BananaYellowBright = Color(0xFFFFEB8A)
+val BananaAmber = Color(0xFFB47C12)
+val BananaGreen = Color(0xFF7ED9AD)
+val BananaError = Color(0xFFE57373)
+
+// Dark card accents
+val BananaNewChatBg = Color(0xFF241F12)
+val BananaNewChatBorder = Color(0xFF51472A)
+val BananaModelPillBg = Color(0xFF302914)
+val BananaEngineCardBg = Color(0xFF141A26)
+val BananaEngineCardBorder = Color(0xFF2D3545)
+val BananaAvatarBg = Color(0xFF292313)
+val BananaUserAvatarBg = Color(0xFF26354B)
+val BananaUserAvatarInk = Color(0xFFDBE7FB)
+val BananaModeOffBg = Color(0xFF202431)
+val BananaModeOffBorder = Color(0xFF343D50)
+val BananaModeOffText = Color(0xFFAEB6C6)
+val BananaModeOnBg = Color(0xFF282211)
+val BananaModeOnBorder = Color(0xFF564A27)
+
+// Typography ink tokens
+val BananaText = Color(0xFFF7F0DF)
+val BananaAssistantText = Color(0xFFF3EAD7)
+val BananaMuted = Color(0xFFB8AA8D)
+val BananaLabelMuted = Color(0xFF818A9C)
+val BananaFooterMuted = Color(0xFF697286)
+val BananaInk = Color(0xFF272219)
+val BananaInkStrong = Color(0xFF252016)
+val BananaInkShadow = Color(0xFFD4C39C)
+val BananaInkMuted = Color(0xFF62563F)
+val BananaSuggestionMuted = Color(0xFF71664F)
+val BananaPlaceholderInk = Color(0xFF82765E)
+val BananaScrapInk = Color(0xFF3B2D0C)
+val BananaClubInk = Color(0xFF392F1C)
+val BananaCodeBg = Color(0xFF100F0C)
+val BananaCodeHeaderBg = Color(0xFF1D1B15)
+val BananaDotPattern = Color(0x16F4D66B)
+val BananaHardShadow = Color(0x66000000)
+val BananaSoftShadow = Color(0x40000000)

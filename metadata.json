@@ -1,0 +1,6 @@
+{
+  "name": "Bananabot 5.0",
+  "description": "A reasoning-first Gemini AI chat assistant with a warm paper-cut design, deep reasoning mode, and local conversation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

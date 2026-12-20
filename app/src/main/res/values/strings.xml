@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bananabot 5.0</string>
+    <string name="brand_name">BANANABOT</string>
+    <string name="brand_version">Version 5.0 · Think bigger</string>
+    <string name="new_conversation">New conversation</string>
+    <string name="workspace_label">WORKSPACE</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_deep_reasoning">Deep reasoning</string>
+    <string name="nav_context_memory">Context memory</string>
+    <string name="recent_chats_label">RECENT CHATS</string>
+    <string name="no_recent_chats">Your conversations will appear here locally.</string>
+    <string name="engine_online">AI engine online</string>
+    <string name="engine_detail_deep">gemini-4-hydrogen · Deep reasoning · 30,000 char prompts</string>
+    <string name="engine_detail_standard">gemini-4-hydrogen · Standard mode · 30,000 char prompts</string>
+    <string name="sidebar_footer">Curious by nature. Serious when it matters.\nSecured by Firebase AI Logic.</string>
+    <string name="topbar_title">Bananabot</string>
+    <string name="model_pill_helium">GEMINI HYDROGEN</string>
+    <string name="welcome_eyebrow">✦ BANANABOT · PAPER CUT EDITION</string>
+    <string name="welcome_title_prefix">Jai baba </string>
+    <string name="welcome_title_accent">Dhyey</string>
+    <string name="welcome_title_suffix"> ki!</string>
+    <string name="welcome_tagline">Ask me whatever want bruh</string>
+    <string name="banana_club_badge">✳  BANANA CLUB  ✳</string>
+    <string name="scrap_think_loud">THINK\nLOUD.</string>
+    <string name="scrap_no_limits">NO\nLIMITS</string>
+    <string name="composer_placeholder">Ask Bananabot anything…</string>
+    <string name="mode_deep_on">✦ Deep reasoning ON</string>
+    <string name="mode_standard">○ Standard mode</string>
+    <string name="send_label">Send</string>
+    <string name="disclaimer">AI can make mistakes. Check important information and never enter passwords or private account details.</string>
+    <string name="typing_deep">Working through the problem carefully…</string>
+    <string name="typing_standard">Thinking…</string>
+    <string name="copy_response">Copy response</string>
+    <string name="copied">Copied</string>
+    <string name="copy_code">Copy</string>
+    <string name="memory_explanation">I keep your active conversation history locally on this device so long chats stay coherent. You can clear this conversation at any time with New conversation.</string>
+    <string name="cd_open_menu">Open workspace menu</string>
+    <string name="cd_new_chat">Start a new conversation</string>
+    <string name="cd_delete_chat">Delete conversation</string>
+    <string name="cd_send_message">Send message to Bananabot</string>
+    <string name="cd_toggle_mode">Toggle deep reasoning mode</string>
+    <string name="cd_copy_response">Copy response text</string>
+    <string name="cd_brand_logo">Bananabot mascot logo</string>
+</resources>
