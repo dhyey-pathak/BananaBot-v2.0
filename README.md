@@ -10,19 +10,19 @@ Built with a distinctive banana-inspired paper-grunge aesthetic, Bananabot combi
 
 ---
 
-## ✨ Features
+## Features
 
-- 🧠 **AI Intelligence** — Powered by Google's Gemini API.
-- 💬 **Smart Conversations** — Context-aware conversations with session history.
-- ⚡ **Deep Reasoning** — Configurable thinking modes for challenging prompts.
-- 📝 **Long Prompts** — Designed to handle detailed and complex instructions.
-- 💻 **Programming Assistance** — Help with coding, debugging and technical questions.
-- 🌍 **Multilingual Support** — Communicate in different languages.
-- 🎨 **Unique Interface** — Banana-themed paper-grunge visual identity.
-- 📱 **Responsive Design** — Designed for desktop, tablet and mobile.
-- 🔐 **Secure API Integration** — Server-side API key management.
+-  **AI Intelligence** — Powered by Google's Gemini API.
+-  **Smart Conversations** — Context-aware conversations with session history.
+-  **Deep Reasoning** — Configurable thinking modes for challenging prompts.
+-  **Long Prompts** — Designed to handle detailed and complex instructions.
+-  **Programming Assistance** — Help with coding, debugging and technical questions.
+-  **Multilingual Support** — Communicate in different languages.
+-  **Unique Interface** — Banana-themed paper-grunge visual identity.
+-  **Responsive Design** — Designed for desktop, tablet and mobile.
+-  **Secure API Integration** — Server-side API key management.
 
-## 🎨 The Bananabot Experience
+##  The Bananabot Experience
 
 Bananabot isn't designed to look like every other AI chatbot.
 
@@ -59,7 +59,7 @@ Its visual identity features:
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Bananabot-5.0/
@@ -78,7 +78,7 @@ Bananabot-5.0/
 └── README.md
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Requirements
 
@@ -151,7 +151,7 @@ The application supports configurable environment variables.
 
 Refer to `.env.example` for available defaults.
 
-## 🧠 Project Philosophy
+##  Project Philosophy
 
 Bananabot follows a simple philosophy:
 
@@ -214,4 +214,4 @@ No boring conversations. No unnecessary limitations. Just questions, ideas, crea
 
 ---
 
-© 2026 Bananabot. All rights reserved.
+© 2026 Dhyey Pathak. All rights reserved.
